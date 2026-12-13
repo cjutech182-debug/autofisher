@@ -35,7 +35,7 @@ public class AutoFisherClient implements ClientModInitializer {
     public void onInitializeClient() {
         toggleKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.autofisher.toggle",
-                InputConstants.Type.KEYSYM,
+                InputConstants.Type.KEYBOARD,
                 InputConstants.KEY_R,
                 CATEGORY));
         ClientTickEvents.END_CLIENT_TICK.register(this::onTick);
@@ -78,6 +78,5 @@ public class AutoFisherClient implements ClientModInitializer {
 
     private static void useRod(Minecraft client, LocalPlayer player, InteractionHand hand) {
         client.gameMode.useItem(player, hand);
-        player.swing(hand);
     }
 }
