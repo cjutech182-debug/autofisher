@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autofisher",
+  "version": "${version}",
+  "name": "Auto Fisher",
+  "description": "Press a key to toggle automatic fishing: reels in on a bite and recasts.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.autofisher.AutoFisherClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
